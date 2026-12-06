@@ -1,0 +1,160 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+7 0 obj
+<< /Length 6368 >>
+stream
+0.050 0.080 0.200 rg
+BT /F2 19 Tf 254.43 750.00 Td (Jasreen Kaur) Tj ET
+0.150 0.200 0.400 rg
+BT /F1 9.2 Tf 94.68 734.00 Td (Email: jasreenkaur932@gmail.com   |   GitHub: github.com/jasreen932   |   LinkedIn: linkedin.com/in/jasreen-kaur) Tj ET
+0.080 0.120 0.280 rg
+BT /F2 11.5 Tf 44.00 716.00 Td (Education) Tj ET
+0.250 0.280 0.420 RG 0.7 w 44 712.00 m 568 712.00 l S
+0.080 0.080 0.100 rg
+BT /F2 10.2 Tf 44.00 698.00 Td (University Institute of Engineering and Technology, Panjab University) Tj ET
+0.080 0.080 0.100 rg
+BT /F1 9.6 Tf 44.00 686.00 Td (B.E. in Information Technology) Tj ET
+0.200 0.200 0.250 rg
+BT /F3 9.4 Tf 488.66 686.00 Td (Nov 2022 - Jun 2026) Tj ET
+0.080 0.120 0.280 rg
+BT /F2 11.5 Tf 44.00 666.00 Td (Experience) Tj ET
+0.250 0.280 0.420 RG 0.7 w 44 662.00 m 568 662.00 l S
+0.080 0.080 0.100 rg
+BT /F2 10.2 Tf 44.00 648.00 Td (Full Stack Developer Intern - Future Finders, Mohali) Tj ET
+0.200 0.200 0.250 rg
+BT /F3 9.4 Tf 492.33 648.00 Td (Jan 2026 - Jun 2026) Tj ET
+0.250 0.250 0.300 rg
+BT /F3 9.2 Tf 44.00 637.00 Td (Mohali, Punjab, India) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 624.00 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 624.00 Td (Developed and maintained full-stack web applications using React.js, Node.js, Express.js, and MongoDB.) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 611.40 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 611.40 Td (Built responsive user interfaces and integrated RESTful APIs to deliver dynamic web functionalities.) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 598.80 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 598.80 Td (Implemented authentication, database management, and third-party service integrations in web applications.) Tj ET
+0.080 0.080 0.100 rg
+BT /F2 10.2 Tf 44.00 582.20 Td (Python Trainee - ThinkNEXT, Mohali) Tj ET
+0.200 0.200 0.250 rg
+BT /F3 9.4 Tf 529.65 582.20 Td (June 2024) Tj ET
+0.250 0.250 0.300 rg
+BT /F3 9.2 Tf 44.00 571.20 Td (Mohali, Punjab, India) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 558.20 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 558.20 Td (Learned and applied core Python programming concepts, including functions, data structures, and object-oriented programming.) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 545.60 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 545.60 Td (Developed mini-projects and coding exercises to strengthen problem-solving and logical thinking skills.) Tj ET
+0.080 0.120 0.280 rg
+BT /F2 11.5 Tf 44.00 517.00 Td (Projects) Tj ET
+0.250 0.280 0.420 RG 0.7 w 44 513.00 m 568 513.00 l S
+0.080 0.080 0.100 rg
+BT /F2 10.2 Tf 44.00 499.00 Td (Quick AI) Tj ET
+0.150 0.250 0.600 rg
+BT /F1 9.0 Tf 485.83 499.00 Td (github.com/jasreen932) Tj ET
+0.250 0.250 0.300 rg
+BT /F3 9.2 Tf 44.00 488.00 Td (React.js, Node.js, Express.js, Neon DB, OpenAI) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 475.00 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 475.00 Td (Developed a full-stack AI content generation platform integrating OpenAI APIs for article writing, blog title generation, and resume) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 462.40 Td (review, with secure user authentication and account management using Clerk, responsive dashboards, cloud-based file storage, and) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 449.80 Td (image processing support.) Tj ET
+0.080 0.080 0.100 rg
+BT /F2 10.2 Tf 44.00 433.20 Td (LungScan-AI) Tj ET
+0.150 0.250 0.600 rg
+BT /F1 9.0 Tf 485.83 433.20 Td (github.com/jasreen932) Tj ET
+0.250 0.250 0.300 rg
+BT /F3 9.2 Tf 44.00 422.20 Td (Python, CNN, Flask, JWT Auth) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 409.20 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 409.20 Td (Developed an end-to-end medical AI platform leveraging fine-tuned MobileNetV2 that detects pulmonary diseases with 95%) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 396.60 Td (accuracy, featuring JWT-secured Flask APIs, Docker containerization, and automated PDF diagnostic reporting with confidence) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 384.00 Td (metrics.) Tj ET
+0.080 0.080 0.100 rg
+BT /F2 10.2 Tf 44.00 367.40 Td (Multi-Vendor E-Commerce Marketplace) Tj ET
+0.150 0.250 0.600 rg
+BT /F1 9.0 Tf 485.83 367.40 Td (github.com/jasreen932) Tj ET
+0.250 0.250 0.300 rg
+BT /F3 9.2 Tf 44.00 356.40 Td (React.js, Node.js, Express.js, MongoDB) Tj ET
+0.150 0.150 0.200 rg
+BT /F2 9.6 Tf 47.00 343.40 Td (-) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 343.40 Td (Developed a full-stack multi-vendor e-commerce marketplace using the MERN stack, implementing role-based authentication for) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 330.80 Td (Buyers, Sellers, and Admins, integrating Razorpay for secure online transactions, and designing RESTful APIs and MongoDB) Tj ET
+0.120 0.120 0.150 rg
+BT /F1 9.6 Tf 56.00 318.20 Td (database models for scalable data handling.) Tj ET
+0.080 0.120 0.280 rg
+BT /F2 11.5 Tf 44.00 289.60 Td (Technical Skills) Tj ET
+0.250 0.280 0.420 RG 0.7 w 44 285.60 m 568 285.60 l S
+0.080 0.080 0.100 rg
+BT /F2 9.4 Tf 44.00 271.60 Td (Languages:) Tj ET
+0.080 0.080 0.100 rg
+BT /F1 9.4 Tf 95.40 271.60 Td (C++, C, Python, Java, JavaScript, SQL, HTML) Tj ET
+0.080 0.080 0.100 rg
+BT /F2 9.4 Tf 44.00 256.00 Td (Developer Tools:) Tj ET
+0.080 0.080 0.100 rg
+BT /F1 9.4 Tf 118.70 256.00 Td (Git, GitHub, VS Code, Postman, MongoDB Compass, Postgres, npm, Vercel, Render, Netlify, Chrome DevTools) Tj ET
+0.080 0.080 0.100 rg
+BT /F2 9.4 Tf 44.00 240.40 Td (Technologies/Frameworks:) Tj ET
+0.080 0.080 0.100 rg
+BT /F1 9.4 Tf 157.88 240.40 Td (React.js, Node.js, Express.js, EJS, MongoDB, Mongoose, JavaScript \(ES6+\), HTML5, CSS3, Bootstrap,) Tj ET
+0.080 0.080 0.100 rg
+BT /F1 9.4 Tf 44.00 227.80 Td (Flexbox, Grid, DOM, jQuery, REST APIs, JSON, React Router DOM, Context API, JWT Authentication, Material UI, Tailwind, Redux) Tj ET
+0.080 0.120 0.280 rg
+BT /F2 11.5 Tf 44.00 200.20 Td (Certifications) Tj ET
+0.250 0.280 0.420 RG 0.7 w 44 196.20 m 568 196.20 l S
+0.080 0.080 0.100 rg
+BT /F2 9.8 Tf 44.00 182.20 Td (Mastering Data Structures Algorithms using C and C++ - Udemy) Tj ET
+0.200 0.200 0.250 rg
+BT /F3 9.3 Tf 532.66 182.20 Td (Apr 2026) Tj ET
+0.080 0.080 0.100 rg
+BT /F2 9.8 Tf 44.00 168.20 Td (The Complete Full-Stack Web Development Bootcamp - Udemy) Tj ET
+0.200 0.200 0.250 rg
+BT /F3 9.3 Tf 532.66 168.20 Td (Apr 2026) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000333 00000 n 
+0000000404 00000 n 
+0000000477 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+6897
+%%EOF
